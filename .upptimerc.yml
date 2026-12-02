@@ -1,31 +1,28 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+owner: DuoNov
+repo: durum
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: DUONOV Türkçe ana sayfa
+    url: https://duonov.com/
+  - name: DUONOV Tiếng Việt ana sayfa
+    url: https://duonov.com/vi/trang-chu/
+  - name: DUONOV English ana sayfa
+    url: https://duonov.com/en/home/
+  - name: DUONOV Go oyun sayfası
+    url: https://duonov.com/oyun/
+  - name: WordPress API
+    url: https://duonov.com/wp-json/
+
+assignees:
+  - berkayyilmaz00-sketch
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  baseUrl: /durum
+  name: DUONOV Durum
+  introTitle: DUONOV site durumu
+  introMessage: Bu sayfa duonov.com'un ayakta olup olmadığını gösterir.
   navbar:
-    - title: Status
+    - title: Durum
       href: /
     - title: GitHub
       href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
