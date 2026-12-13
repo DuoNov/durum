@@ -4,81 +4,89 @@
     "url": "https://duonov.com/",
     "icon": "https://icons.duckduckgo.com/ip3/duonov.com.ico",
     "slug": "duonov-tuerkce-ana-sayfa",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "down",
+    "uptime": "99.87%",
+    "uptimeDay": "98.64%",
+    "uptimeWeek": "99.81%",
+    "uptimeMonth": "99.87%",
+    "uptimeYear": "99.87%",
     "time": 1323,
     "timeDay": 1511,
     "timeWeek": 1368,
     "timeMonth": 1323,
     "timeYear": 1323,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-13": 20
+    }
   },
   {
     "name": "DUONOV Tiếng Việt ana sayfa",
     "url": "https://duonov.com/vi/trang-chu/",
     "icon": "https://icons.duckduckgo.com/ip3/duonov.com.ico",
     "slug": "duonov-tieng-viet-ana-sayfa",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "down",
+    "uptime": "99.90%",
+    "uptimeDay": "98.98%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.90%",
+    "uptimeYear": "99.90%",
     "time": 1769,
     "timeDay": 1738,
     "timeWeek": 1936,
     "timeMonth": 1769,
     "timeYear": 1769,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-13": 15
+    }
   },
   {
     "name": "DUONOV English ana sayfa",
     "url": "https://duonov.com/en/home/",
     "icon": "https://icons.duckduckgo.com/ip3/duonov.com.ico",
     "slug": "duonov-english-ana-sayfa",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "down",
+    "uptime": "99.93%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.93%",
+    "uptimeYear": "99.93%",
     "time": 1732,
     "timeDay": 1465,
     "timeWeek": 1447,
     "timeMonth": 1732,
     "timeYear": 1732,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-13": 10
+    }
   },
   {
     "name": "DUONOV Go oyun sayfası",
     "url": "https://duonov.com/oyun/",
     "icon": "https://icons.duckduckgo.com/ip3/duonov.com.ico",
     "slug": "duonov-go-oyun-sayfasi",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "down",
+    "uptime": "99.97%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "99.97%",
     "time": 2651,
     "timeDay": 1954,
     "timeWeek": 2614,
     "timeMonth": 2651,
     "timeYear": 2651,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-13": 5
+    }
   },
   {
     "name": "WordPress API",
     "url": "https://duonov.com/wp-json/",
     "icon": "https://icons.duckduckgo.com/ip3/duonov.com.ico",
     "slug": "word-press-api",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -87,6 +95,8 @@
     "timeWeek": 1270,
     "timeMonth": 1321,
     "timeYear": 1321,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-13": 0
+    }
   }
 ]
