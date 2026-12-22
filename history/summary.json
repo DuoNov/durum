@@ -4,15 +4,15 @@
     "url": "https://duonov.com/",
     "icon": "https://icons.duckduckgo.com/ip3/duonov.com.ico",
     "slug": "duonov-tuerkce-ana-sayfa",
-    "status": "up",
-    "uptime": "94.32%",
-    "uptimeDay": "73.67%",
-    "uptimeWeek": "93.08%",
-    "uptimeMonth": "94.32%",
-    "uptimeYear": "94.32%",
+    "status": "down",
+    "uptime": "94.47%",
+    "uptimeDay": "98.63%",
+    "uptimeWeek": "92.88%",
+    "uptimeMonth": "94.47%",
+    "uptimeYear": "94.47%",
     "time": 1371,
-    "timeDay": 1207,
-    "timeWeek": 1373,
+    "timeDay": 1187,
+    "timeWeek": 1342,
     "timeMonth": 1371,
     "timeYear": 1371,
     "dailyMinutesDown": {
@@ -20,7 +20,8 @@
       "2026-12-13": 439,
       "2026-12-17": 76,
       "2026-12-16": 243,
-      "2026-12-21": 379
+      "2026-12-21": 379,
+      "2026-12-22": 20
     }
   },
   {
@@ -28,15 +29,15 @@
     "url": "https://duonov.com/vi/trang-chu/",
     "icon": "https://icons.duckduckgo.com/ip3/duonov.com.ico",
     "slug": "duonov-tieng-viet-ana-sayfa",
-    "status": "up",
-    "uptime": "94.38%",
-    "uptimeDay": "74.00%",
-    "uptimeWeek": "93.17%",
-    "uptimeMonth": "94.38%",
-    "uptimeYear": "94.38%",
+    "status": "down",
+    "uptime": "94.54%",
+    "uptimeDay": "98.97%",
+    "uptimeWeek": "93.03%",
+    "uptimeMonth": "94.54%",
+    "uptimeYear": "94.54%",
     "time": 1705,
-    "timeDay": 1187,
-    "timeWeek": 1340,
+    "timeDay": 1175,
+    "timeWeek": 1317,
     "timeMonth": 1705,
     "timeYear": 1705,
     "dailyMinutesDown": {
@@ -44,7 +45,8 @@
       "2026-12-13": 434,
       "2026-12-17": 76,
       "2026-12-16": 238,
-      "2026-12-21": 374
+      "2026-12-21": 374,
+      "2026-12-22": 15
     }
   },
   {
@@ -52,15 +54,15 @@
     "url": "https://duonov.com/en/home/",
     "icon": "https://icons.duckduckgo.com/ip3/duonov.com.ico",
     "slug": "duonov-english-ana-sayfa",
-    "status": "up",
-    "uptime": "94.43%",
-    "uptimeDay": "74.34%",
-    "uptimeWeek": "93.27%",
-    "uptimeMonth": "94.43%",
-    "uptimeYear": "94.43%",
+    "status": "down",
+    "uptime": "94.61%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "93.17%",
+    "uptimeMonth": "94.61%",
+    "uptimeYear": "94.61%",
     "time": 1601,
-    "timeDay": 1199,
-    "timeWeek": 1331,
+    "timeDay": 1201,
+    "timeWeek": 1303,
     "timeMonth": 1601,
     "timeYear": 1601,
     "dailyMinutesDown": {
@@ -68,7 +70,8 @@
       "2026-12-13": 429,
       "2026-12-17": 76,
       "2026-12-16": 233,
-      "2026-12-21": 370
+      "2026-12-21": 370,
+      "2026-12-22": 10
     }
   },
   {
@@ -76,15 +79,15 @@
     "url": "https://duonov.com/oyun/",
     "icon": "https://icons.duckduckgo.com/ip3/duonov.com.ico",
     "slug": "duonov-go-oyun-sayfasi",
-    "status": "up",
-    "uptime": "94.48%",
-    "uptimeDay": "74.67%",
-    "uptimeWeek": "93.36%",
-    "uptimeMonth": "94.48%",
-    "uptimeYear": "94.48%",
+    "status": "down",
+    "uptime": "94.67%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "93.31%",
+    "uptimeMonth": "94.67%",
+    "uptimeYear": "94.67%",
     "time": 2874,
-    "timeDay": 4171,
-    "timeWeek": 3197,
+    "timeDay": 3848,
+    "timeWeek": 3221,
     "timeMonth": 2874,
     "timeYear": 2874,
     "dailyMinutesDown": {
@@ -92,7 +95,8 @@
       "2026-12-13": 424,
       "2026-12-17": 76,
       "2026-12-16": 228,
-      "2026-12-21": 365
+      "2026-12-21": 365,
+      "2026-12-22": 5
     }
   },
   {
@@ -100,15 +104,15 @@
     "url": "https://duonov.com/wp-json/",
     "icon": "https://icons.duckduckgo.com/ip3/duonov.com.ico",
     "slug": "word-press-api",
-    "status": "up",
-    "uptime": "94.54%",
-    "uptimeDay": "75.00%",
+    "status": "down",
+    "uptime": "94.74%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "93.46%",
-    "uptimeMonth": "94.54%",
-    "uptimeYear": "94.54%",
+    "uptimeMonth": "94.74%",
+    "uptimeYear": "94.74%",
     "time": 1302,
-    "timeDay": 1242,
-    "timeWeek": 1248,
+    "timeDay": 1027,
+    "timeWeek": 1232,
     "timeMonth": 1302,
     "timeYear": 1302,
     "dailyMinutesDown": {
@@ -116,7 +120,8 @@
       "2026-12-13": 419,
       "2026-12-17": 76,
       "2026-12-16": 223,
-      "2026-12-21": 360
+      "2026-12-21": 360,
+      "2026-12-22": 0
     }
   }
 ]
